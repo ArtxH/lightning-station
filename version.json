@@ -1,0 +1,16 @@
+{
+    "version": "1.0.0",
+    "files": [
+        "main.py",
+        "config.py",
+        "as3935.py",
+        "storage.py",
+        "wifi_manager.py",
+        "webserver.py",
+        "websocket_manager.py",
+        "ota.py",
+        "www/index.html",
+        "www/style.css",
+        "www/app.js"
+    ]
+}

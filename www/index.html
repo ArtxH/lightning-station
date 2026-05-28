@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lightning Station</title>
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"
+/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="sidebar">
+
+    <div class="card">
+
+        <h1>LIGHTNING STATION</h1>
+
+        <div id="counter">0</div>
+
+        <div class="sub">
+            strikes inside 40km
+        </div>
+
+        <div id="battery">
+            Battery: --
+        </div>
+
+        <button onclick="checkUpdate()">
+            Check Firmware Update
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Distance</th>
+                    <th>Energy</th>
+                </tr>
+            </thead>
+
+            <tbody id="table"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<div class="card map-card">
+    <div id="map"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

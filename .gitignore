@@ -1,0 +1,30 @@
+# Python / Micropython
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite
+*.db
+
+# Virtual environments
+.venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+Thumbs.db
+
+# Build / firmware
+*.bin
+*.uf2
+*.map
+
+# Node modules (if any frontend tooling is added later)
+node_modules/

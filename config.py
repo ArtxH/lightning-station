@@ -1,0 +1,25 @@
+# WiFi
+WIFI_SSID = "YOUR_WIFI"
+WIFI_PASSWORD = "YOUR_PASSWORD"
+# Access Point
+AP_SSID = "LightningStation"
+AP_PASSWORD = "stormtracker"
+# Device Coordinates
+DEVICE_LAT = 18.5000
+DEVICE_LON = -69.9000
+# Radius
+MAX_RADIUS_KM = 40
+# Battery ADC
+BATTERY_ADC_PIN = 34
+# AS3935
+I2C_SDA = 21
+I2C_SCL = 22
+IRQ_PIN = 27
+# Sleep
+LIGHT_SLEEP_MS = 15000
+# Storage
+MAX_EVENTS = 1000
+# OTA
+GITHUB_USER = "YOUR_USERNAME"
+GITHUB_REPO = "lightning-station"
+GITHUB_BRANCH = "main
